@@ -80,17 +80,16 @@ function cards(k) {
      <div class="chk">${icon.chart}<div>공시가격은 <b>해마다 바뀌므로</b> 보유 비용 변화 확인</div></div>
    </div>`,
 
-  // 5 CTA
-  `<div class="kicker">내 상황에 맞게 확인하고 싶다면?</div>
+  // 5 SUMMARY (상담 유도 없음)
+  `<div class="kicker">오늘의 핵심 정리</div>
    <div class="sum">
      <div>① 청문요청안 신고가액 <b class="ink">2억 6,500만원</b></div>
      <div>② 올해 공시가격 <b class="red">1억 9,400만원</b></div>
      <div>③ 기사 기준 차이 <b class="red">7,100만원</b></div>
    </div>
    <div class="cta">
-     <div class="cta-q">상담 신청하세요</div>
-     <div class="cta-big">→ 프로필 링크(네이버폼)</div>
-     <div class="cta-s">공인중개사가 직접 상담해드려요</div>
+     <div class="cta-q">기준 가격은 목적마다 달라요</div>
+     <div class="cta-s">취득세·보유세·대출별 기준 가격을 확인하세요</div>
    </div>
    <div class="src">출처: 한국경제·박스뉴스 12/2 보도(후보자 측은 착오 신고, 정정 예정이라 밝힘) · 특정 인물에 대한 평가가 아닌 일반 정보 · 투자 권유 아님</div>`,
   ];

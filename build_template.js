@@ -115,9 +115,8 @@ function cards(k) {
      <div class="chk">${icon.swap}<div><b>환금성</b> 나중에 팔 수 있는 입지인지</div></div>
    </div>
    <div class="cta">
-     <div class="cta-q">지금 집을 산다면?</div>
-     <div class="opts"><div class="opt">① 아파트 존버</div><div class="opt">② 빌라라도 매수</div><div class="opt">③ 계속 전월세</div></div>
-     <div class="cta-s">💬 번호로 댓글 남겨주세요</div>
+     <div class="cta-q">한 줄 정리</div>
+     <div class="cta-s">(핵심 메시지 한 줄을 여기에 씁니다. 상담·문의 유도, 댓글·DM 유도, 외부 링크 안내는 넣지 않음)</div>
    </div>
    <div class="src">출처: 한국부동산원 10월 전국주택가격동향(11/16 발표) · 월간 상승률 기준 · 투자 권유 아님</div>`,
   ];
